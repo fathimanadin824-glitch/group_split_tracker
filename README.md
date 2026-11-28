@@ -38,26 +38,6 @@ Managing shared expenses with friends, family, roommates, or travel groups can b
 
 *These are documented architectural choices and should not be considered implemented until verified in the application.*
 
-## 📱 Application Screenshots
-
-Add your application screenshots here.
-
-Example:
-
-```text
-screenshots/
-  dashboard.png
-  expenses.png
-  groups.png
-  analytics.png
-```
-
-Then display them using:
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-```
-
 ## ⚙️ Installation & Setup
 
 1. Clone the repository:
